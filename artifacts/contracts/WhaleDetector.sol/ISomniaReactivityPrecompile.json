@@ -1,0 +1,77 @@
+{
+  "_format": "hh-sol-artifact-1",
+  "contractName": "ISomniaReactivityPrecompile",
+  "sourceName": "contracts/WhaleDetector.sol",
+  "abi": [
+    {
+      "inputs": [
+        {
+          "components": [
+            {
+              "internalType": "bytes32[4]",
+              "name": "eventTopics",
+              "type": "bytes32[4]"
+            },
+            {
+              "internalType": "address",
+              "name": "emitter",
+              "type": "address"
+            },
+            {
+              "internalType": "address",
+              "name": "handlerContractAddress",
+              "type": "address"
+            },
+            {
+              "internalType": "bytes4",
+              "name": "handlerFunctionSelector",
+              "type": "bytes4"
+            },
+            {
+              "internalType": "uint256",
+              "name": "priorityFeePerGas",
+              "type": "uint256"
+            },
+            {
+              "internalType": "uint256",
+              "name": "maxFeePerGas",
+              "type": "uint256"
+            },
+            {
+              "internalType": "uint256",
+              "name": "gasLimit",
+              "type": "uint256"
+            },
+            {
+              "internalType": "bool",
+              "name": "isGuaranteed",
+              "type": "bool"
+            },
+            {
+              "internalType": "bool",
+              "name": "isCoalesced",
+              "type": "bool"
+            }
+          ],
+          "internalType": "struct ISomniaReactivityPrecompile.SubscriptionData",
+          "name": "data",
+          "type": "tuple"
+        }
+      ],
+      "name": "createSubscription",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    }
+  ],
+  "bytecode": "0x",
+  "deployedBytecode": "0x",
+  "linkReferences": {},
+  "deployedLinkReferences": {}
+}
